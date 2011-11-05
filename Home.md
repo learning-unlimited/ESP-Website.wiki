@@ -62,6 +62,6 @@ This site would not be complete without mentioning [Django](http://www.djangopro
 
 ## Need help installing or running our code?
 
-There is an evolving guide on how to [install](Install) this code.  If you're trying to install and set it up, drop us a note; we'll help you get it going.
+There is an evolving guide on how to [install](wiki/Install) this code.  If you're trying to install and set it up, drop us a note; we'll help you get it going.
 
 Here are some instructions on how to [use](http://wiki.learningu.org/How_to_use_the_website) the site once it's been installed.  They're still being developed but have become quite extensive.
