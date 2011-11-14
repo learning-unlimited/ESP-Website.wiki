@@ -4,12 +4,13 @@ Our automated testing it currently run though Buildbot. Buildbot is a master/sla
 In the case of LU's testing setup, the master process is at **diogenes.learningu.org:9580**. We currently have the following slaves set up:
 
 * hippo-slave -- Running on hippo.learningu.org, an Ubuntu VM.
+
 (Updated 11/14/11 by Gurtej)
 
 Pretty much all the documentation you need regarding Buildbot can be found in Buildbot's documentation on their site: http://buildbot.net/buildbot/docs/current/index.html.
 
 # Setting up a new slave
-First, you need to tell the master that the buildslave we're going to create exists. You do this by editing /lu/buildbot/master/master.cfg. Find the lines that say:
+First, you need to tell the master to look for the buildslave that we're going to create, and create a username and password for it. You do this by editing /lu/buildbot/master/master.cfg. Find the lines that say:
 
     # the 'slaves' list defines the set of allowable buildslaves. Each element is
     # a BuildSlave object, which is created with bot-name, bot-password.  These
