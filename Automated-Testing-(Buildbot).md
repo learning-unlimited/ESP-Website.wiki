@@ -30,3 +30,36 @@ Now you need to create the slave and connect it to the master process.
 It may be useful to have the buildslave running in a python virtual environment. If you wish to do this, make sure virtualenv is installed, then activate the buildbot directory. To use the example of Hippo, you would cd to /mnt/ebs/buildbot then run `virtualenv --no-site-packages sandbox` and `source sandbox/bin/activate`.
 
 Now create your buildslave: `buildslave create-slave [slave-name] [master-location] [slave-username] [slave-password]` where slave-username and slave-password are the same as the ones you added to master.cfg earlier. In the case of hippo: `buildslave create-slave hippo-slave diogenes.learningu.org:9580 hippo-slave [hippo's password]`. Then run the buildbot: `buildslave start [slave-name]` to start the buildslave process. In the case of hippo: `buildslave start hippo-slave`. This should connect with no errors and print a message saying that the slave attached. Congratulations, you've successfully set up your buildslave!
+
+## Add your slave to some builders
+You have a slave now, but it's not useful until you add it to one or more builders. The builders are what actually get told to build. They then choose the first available buildslave that they contain and run the build on it. In the case of LU, we have the builders set up to have one builder per buildslave (to be able to force builds on specific slaves) and one builder ('test-all') that contains all the slaves. Test-all is set up with a scheduler to run tests whenever changes to the code happen. To change which builders your buildslave is included in, you need to once again edit master.cfg (located at /lu/buildbot/master/master.cfg on diogenes). Find the following section:
+
+    b1 = {'name': "test-all",
+          'slavenames': ["someslave", "anotherslave"],
+          'builddir': "test-all",
+          'factory': f1, # This refers to the set of instructions on how to build (also in master.cfg)
+          }
+    b2 = {'name': "test-someslave",
+          'slavenames': ["someslave"],
+          'builddir': "test-someslave",
+          'factory': f1,
+         }
+    b3 = {'name': "test-anotherslave",
+          'slavenames': ["anotherslave"],
+          'builddir': "test-anotherslave",
+          'factory': f1,
+         }
+    c['builders'] = [b1, b2, b3]
+
+This creates and then adds all of the builders. If you want to add another builder, you should create and add it:
+
+    # Create your builder
+    b4 = {'name': "test-yourslave",
+          'slavenames': ["yourslave"],
+          'builddir': "test-yourslave",
+          'factory': f1, # You may want to change this if you have want a different set of build instructions for your slave
+         }
+    # Add your builder:
+    c['builders'] = [b1, b2, b3, b4]
+
+In the case of LU, you should also add your buildslave to the test-all builder, by adding it to the list of slave names. Once again, don't forget to reconfig your master (`sudo buildbot reconfig master`). When you go to the buildbot site your builder should now show up.
