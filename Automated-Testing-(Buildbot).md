@@ -23,7 +23,7 @@ You need to add another BuildSlave object to the list of BuildSlaves. To do this
 
 You have changed the master configuration file, but the master doesn't know this until you tell it so by going up a directory (`cd ..`), and calling `sudo buildbot reconfig master`, where master is the name of the directory containing your master process (in the case of LU it is just 'master').
 
-Now you need to create the slave and connect it to the master process. You first need to make the buildslave, with the correct configuration.
+Now you need to create the slave and connect it to the master process.
 
 It may be useful to have the buildslave running in a python virtual environment. If you wish to do this, make sure virtualenv is installed, then activate the buildbot directory. To use the example of Hippo, you would cd to /mnt/ebs/buildbot then run `virtualenv --no-site-packages sandbox` and `source sandbox/bin/activate`.
 
