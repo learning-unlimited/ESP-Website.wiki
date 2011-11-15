@@ -9,6 +9,8 @@ In the case of LU's testing setup, the master process is at **diogenes.learningu
 
 Pretty much all the documentation you need regarding Buildbot can be found in Buildbot's documentation on their site: http://buildbot.net/buildbot/docs/current/index.html.
 
+Buildbot has a very user-friendly web interface, which give useful features like the Waterfall view of building, and the ability to force builds. LU's buildbot web interface is located at http://buildbot.learningu.org.
+
 # Setting up a new slave
 ## Configure the master
 First, you need to tell the master to look for the buildslave that we're going to create, and create a username and password for it. You do this by editing /lu/buildbot/master/master.cfg. Find the lines that say:
