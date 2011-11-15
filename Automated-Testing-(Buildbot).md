@@ -1,5 +1,5 @@
 # Automated Testing (Buildbot)
-Our automated testing it currently run though Buildbot. Buildbot is a master/slave system. This means there is a master process running somewhere which manages all the build slaves, testers, schedulers, etc. Then there are individual slave processes, potentially running on completely different machines (as is the case in LU's set up), which connect to the master and perform actions as and when the master process tells them to.
+Our automated testing is currently run though Buildbot. Buildbot is a master/slave system. This means there is a master process running somewhere which manages all the build slaves, testers, schedulers, etc. Then there are individual slave processes, potentially running on completely different machines (as is the case in LU's set up), which connect to the master and perform actions as and when the master process tells them to.
 
 In the case of LU's testing setup, the master process is at **diogenes.learningu.org:9580**. We currently have the following slaves set up:
 
@@ -7,9 +7,9 @@ In the case of LU's testing setup, the master process is at **diogenes.learningu
 
 (Updated 11/14/11 by Gurtej)
 
-Pretty much all the documentation you need regarding Buildbot can be found in Buildbot's documentation on their site: http://buildbot.net/buildbot/docs/current/index.html.
-
 Buildbot has a very user-friendly web interface, which give useful features like the Waterfall view for building, and the ability to force builds. LU's buildbot web interface is located at http://buildbot.learningu.org.
+
+Pretty much all the documentation you need regarding Buildbot can be found in Buildbot's documentation on their site: http://buildbot.net/buildbot/docs/current/index.html.
 
 # Setting up a new slave
 ## Configure the master
