@@ -1,36 +1,43 @@
-# Welcome to the ESP Website Code Page
+# Welcome to Learning Unlimited's ESP Website Source Code Repository
 
-This site is used to track the code of an open-source web platform used by university students to run educational programs for middle and high school students.  The code was originally used just at [http://esp.mit.edu](http://esp.mit.edu/), but it has since spread to run many other sites including [http://splashchicago.learningu.org](http://splashchicago.learningu.org) and [http://www.stanfordesp.org](http://www.stanfordesp.org).
+This site is used to track the code of an open-source web platform used by university students to run educational programs for middle and high school students. The code was originally used just at [http://esp.mit.edu](http://esp.mit.edu/), but it has since spread to run many other sites including [http://splashchicago.learningu.org](http://splashchicago.learningu.org) and [http://www.stanfordesp.org](http://www.stanfordesp.org). The source code is licensed under the [MIT License](https://opensource.org/license/mit).
 
-We are releasing the the source code under the [GNU Affero General Public License (AGPLv3)](http://www.gnu.org/licenses/agpl.html).
-
-The code is based on [Django](http://djangoproject.com/), a library for the [Python](http://python.org/) language.  It has a number of other dependencies, documented on the [install](Install) page.
+The code is based on [Django](http://djangoproject.com/), a library for the [Python](http://python.org/) language. It has a number of other dependencies, documented on the [install](Install) page.
 
 ## News
 
-We've been selected for Google Summer of Code 2011!  (Well, I guess that was news a while ago, but it probably ought to get posted anyway...)  Feel free to take a look at our GSoC Ideas page, at [http://wiki.learningu.org/GSOC_Ideas](http://wiki.learningu.org/GSOC_Ideas).  We have two students, Jordan and Vishal (mentored by Adam and Michael, respectively); both will be committing to branches in this Git repository, so feel free to take a look at what they're doing.
-
-## What this page is used for
-
-This is the home for the development of the ESP website, used now at [http://esp.mit.edu] and on numerous sites run by [http://www.learningu.org Learning Unlimited]. Please feel free to browse around and see how we're doing.
-
-Because we're a small team, we're not really using Trac any longer to manage tickets or milestones.  (This might change as our team grows, which is why we're still maintaining this site.)  Instead, we mostly use mailing lists and the Learning Unlimited wiki.  If you'd like to join in the development, drop us an e-mail and we'll give you access to the wiki and/or add you to our mailing lists.
+We've been selected for Google Summer of Code 2026! Feel free to take a look at our [GSoC Ideas page](https://docs.google.com/document/d/e/2PACX-1vQHE4OyXDdhDPkP2X7OWdSjauW_rQi1Fhr3RwEgTrSjDbrHO3nePDCdJkCheeocMrRTdqbHqnmb9WcG/pub).
 
 ## What?? I have a problem and I just need help!
 
-If you are having an issue using the web site (i.e. you need help from us), please feel free to email us at **web-team** at **learningu.org**. However, if you know (by us telling you or common sense) that you are asking us to modify the code, please add it to the wiki (below).
-
-## Great! How do I add a request to the wiki?
-
-First, _the wiki is not used for support, only for fixing defects of the web site_ (enhancements, fixing bugs, etc). That being said, please look through the entries already on the [todo page](http://wiki.learningu.org/Web_Team_Todo).  Chances are, we've already got what you're asking for on our list. If you can't find any entry that sounds like what you want, you can either create an account on the Wiki and add your item (you'll have to wait for account approval, but we'll grant it if you're part of any LU chapter) or please e-mail us and we will add it or fix it right away.
+If you are having an issue __using__ the web site (i.e. you need help from us), please feel free to email us at **websupport** at **learningu.org**.
 
 ## I want to get involved!
 
-Awesome!  E-mail **web-team** at **learningu.org**, or join us in our Jabber chat, lu-web@conference.jabber.org.
+Great, thanks for your interest in contributing to our project! We are really passionate about it, and we're excited whenever there are other people that are also passionate about web development and/or education outreach. If you want to get involved, please note the following rules:
 
-If you want to get a better idea of what projects you might do, a nice sampling is our [Google Summer of Code Ideas Page](http://wiki.learningu.org/GSOC_Ideas).  If you want to get a better idea of what we do, you can take a look at [Learning Unlimited's home page](http://www.learningu.org) or you can take a look at this [material](http://wiki.learningu.org/What_is_a_Splash) that we give to college students interested in starting a Splash.
+1. __Respect all contributors of the project__. Specifically, please make sure to follow our [Code of Conduct](https://github.com/learning-unlimited/ESP-Website?tab=coc-ov-file#readme). Remember, contributors include anyone who interacts with this repository, such as issue writers, commenters, committers, reviewers, and maintainers.
+2. Please request assignment to an issue before working on it. This helps ensure that multiple contributors aren't working on the same task, helps keep track of responsibilities, and also allows the maintainers to provide feedback on suitability for new contributors.
+   - New contributors are limited to a maximum of five issue assignments at any given time. This does not include issues that have pull requests under review.
+3. All contributions must be submitted and reviewed by a human (see below for our detailed AI policy). This ensures that our codebase, which is used in production across the US, remains functional, secure, and maintainable. Further, this helps to promote a friendly environment for new contributors. All reviews require at least one review by a human, who may be assisted by AI tools. AI tools may be used for the development of pull requests, but all code must be checked for accuracy and completeness by the human submitter before the pull request can be reviewed. All AI usage should be disclosed upon submitting a pull request.
+4. We reserve the right to reject low quality pull request submissions. Repeated offences may result in a ban from this repository.
+5. Conversation on an issue should be limited to the scope of the issue. Please use the [discussion section](https://github.com/learning-unlimited/ESP-Website/discussions) for discussions unrelated to specific issues.
 
-## Who are you?
+### AI Policy
+
+The use of generative AI is permitted for most aspects of a pull request submission (e.g., software creation and review, generating documentation and tests).
+
+**Required disclosure**: All new pull request submissions must include an AI usage disclosure section that clearly states whether generative AI tools were used. This disclosure must include
+
+* **Tool identification**: Specify which AI systems and versions were employed, noting exactly where they were applied (code, documentation, manuscript sections).
+* **Scope of assistance**: Describe the nature of support provided—examples include code generation, refactoring assistance, and testing scaffolding.
+* **Human verification confirmation**: Contributors must affirm that human team members thoroughly reviewed, modified, and validated all AI-generated content while making primary architectural and design decisions.
+
+**Prohibited AI interactions**: Conversational use of AI between contributors and reviewers is restricted, except for translation support.
+
+**Author accountability**: Submitting contributors bear complete responsibility for accuracy, originality, licensing compliance, and ethical/legal standards of submitted materials. Incomplete or inaccurate AI disclosures constitute ethical violations with consequences ranging from rejection to institutional notification.
+
+## Who are you? (to be updated)
 
 We are all former student leaders, mostly at the MIT Educational Studies Program. Up until now all developers have been MIT students, but that is likely to change soon as we bring in more new developers. The list of people who have contributed include:
 
