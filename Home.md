@@ -28,7 +28,9 @@ Great, thanks for your interest in contributing to our project! We are really pa
 
 Our codebase is based on [Django](http://djangoproject.com/), a library for the [Python](http://python.org/) language. In order to contribute to the project, you will most likely need set up your own [local development environment](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/vagrant.rst). The procedure relies on Virtualbox, Vagrant and Fabric. Your working copy is on your computer, but it is shared with a virtual machine (VM) which actually renders the site.
 
-Once you have a development server installed on your machine, you can then contribute following [these instructions](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/contributing.rst) (and the above [rules](#rules).
+Once you have a development server installed on your machine, you can then contribute following [these instructions](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/contributing.rst) (and the above [rules](#rules). Roughly, the workflow is as follows:
+
+1. Identify an [issue](https://github.com/learning-unlimited/ESP-Website/issues) that you find interesting. We have a whole bunch of them, and they vary by topic and complexity. If you're a new contributor, you may want to filter to just the ["Starter", "Small", and/or "Easy" tag(s)](https://github.com/learning-unlimited/ESP-Website/issues?q=is%3Aissue%20state%3Aopen%20label%3AStarter%20OR%20label%3AEasy%20OR%20label%3ASmall).
 
 ### AI Policy
 
