@@ -14,6 +14,8 @@ If you are having an issue __using__ the web site (i.e. you need help from us), 
 
 Great, thanks for your interest in contributing to our project! We are really passionate about it, and we're excited whenever there are other people that are also passionate about web development and/or education outreach. If you want to get involved, please note the following rules:
 
+### Rules
+
 1. __Respect all contributors of the project__. Specifically, please make sure to follow our [Code of Conduct](https://github.com/learning-unlimited/ESP-Website?tab=coc-ov-file#readme). Remember, contributors include anyone who interacts with this repository, such as issue writers, commenters, committers, reviewers, and maintainers.
    - Unnecessary tagging of individuals (i.e., using @username) may be considered harassment and may result in a ban.
 2. Please request assignment to an issue before working on it. This helps ensure that multiple contributors aren't working on the same task, helps keep track of responsibilities, and also allows the maintainers to provide feedback on suitability for new contributors.
@@ -25,6 +27,8 @@ Great, thanks for your interest in contributing to our project! We are really pa
 ### Getting started
 
 Our codebase is based on [Django](http://djangoproject.com/), a library for the [Python](http://python.org/) language. In order to contribute to the project, you will most likely need set up your own [local development environment](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/vagrant.rst). The procedure relies on Virtualbox, Vagrant and Fabric. Your working copy is on your computer, but it is shared with a virtual machine (VM) which actually renders the site.
+
+Once you have a development server installed on your machine, you can then contribute following [these instructions](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/contributing.rst) (and the above [rules](#rules).
 
 ### AI Policy
 
@@ -69,9 +73,3 @@ Since chapters across the country have been relying more and more on our web sit
 ## How does this work?
 
 This site would not be complete without mentioning [Django](http://www.djangoproject.com), which is the framework we use to power this application. This code will make much more sense in the context of that wonderful project.
-
-## Need help installing or running our code?
-
-There is an evolving guide on how to [install](wiki/Install) this code.  If you're trying to install and set it up, drop us a note; we'll help you get it going.
-
-Here are some instructions on how to [use](http://wiki.learningu.org/How_to_use_the_website) the site once it's been installed.  They're still being developed but have become quite extensive.
