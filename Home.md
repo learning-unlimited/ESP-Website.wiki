@@ -2,8 +2,6 @@
 
 This site is used to track the code of an open-source web platform used by university students to run educational programs for middle and high school students. The code was originally used just at [http://esp.mit.edu](http://esp.mit.edu/), but it has since spread to run many other sites including [http://splashchicago.learningu.org](http://splashchicago.learningu.org) and [http://www.stanfordesp.org](http://www.stanfordesp.org). The source code is licensed under the [MIT License](https://opensource.org/license/mit).
 
-The code is based on [Django](http://djangoproject.com/), a library for the [Python](http://python.org/) language. It has a number of other dependencies, documented on the [install](Install) page.
-
 ## News
 
 We've been selected for Google Summer of Code 2026! Feel free to take a look at our [GSoC Ideas page](https://docs.google.com/document/d/e/2PACX-1vQHE4OyXDdhDPkP2X7OWdSjauW_rQi1Fhr3RwEgTrSjDbrHO3nePDCdJkCheeocMrRTdqbHqnmb9WcG/pub).
@@ -17,13 +15,16 @@ If you are having an issue __using__ the web site (i.e. you need help from us), 
 Great, thanks for your interest in contributing to our project! We are really passionate about it, and we're excited whenever there are other people that are also passionate about web development and/or education outreach. If you want to get involved, please note the following rules:
 
 1. __Respect all contributors of the project__. Specifically, please make sure to follow our [Code of Conduct](https://github.com/learning-unlimited/ESP-Website?tab=coc-ov-file#readme). Remember, contributors include anyone who interacts with this repository, such as issue writers, commenters, committers, reviewers, and maintainers.
+   - Unnecessary tagging of individuals (i.e., using @username) may be considered harassment and may result in a ban.
 2. Please request assignment to an issue before working on it. This helps ensure that multiple contributors aren't working on the same task, helps keep track of responsibilities, and also allows the maintainers to provide feedback on suitability for new contributors.
    - New contributors are limited to a maximum of five issue assignments at any given time. This does not include issues that have pull requests under review.
 3. All contributions (i.e., pull requests) must be submitted and reviewed by a human (see below for our more detailed [AI policy](#AI-policy). This ensures that our codebase, which is used in production across the US, remains functional, secure, and maintainable. Further, this helps to promote a friendly environment for new contributors. All reviews require at least one review by a human, who may be assisted by AI tools. AI tools may be used for the development of pull requests, but all code must be checked for accuracy and completeness by the human submitter before the pull request can be reviewed. All AI usage should be disclosed upon submitting a pull request.
 4. We reserve the right to reject low quality pull request submissions. Repeated offences may result in a ban from this repository.
 5. Conversation on an issue should be limited to the scope of the issue. Please use the [discussion section](https://github.com/learning-unlimited/ESP-Website/discussions) for discussions unrelated to specific issues.
 
+### Getting started
 
+Our codebase is based on [Django](http://djangoproject.com/), a library for the [Python](http://python.org/) language. In order to contribute to the project, you will most likely need set up your own [local development environment](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/vagrant.rst). The procedure relies on Virtualbox, Vagrant and Fabric. Your working copy is on your computer, but it is shared with a virtual machine (VM) which actually renders the site.
 
 ### AI Policy
 
