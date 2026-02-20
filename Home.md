@@ -19,9 +19,11 @@ Great, thanks for your interest in contributing to our project! We are really pa
 1. __Respect all contributors of the project__. Specifically, please make sure to follow our [Code of Conduct](https://github.com/learning-unlimited/ESP-Website?tab=coc-ov-file#readme). Remember, contributors include anyone who interacts with this repository, such as issue writers, commenters, committers, reviewers, and maintainers.
 2. Please request assignment to an issue before working on it. This helps ensure that multiple contributors aren't working on the same task, helps keep track of responsibilities, and also allows the maintainers to provide feedback on suitability for new contributors.
    - New contributors are limited to a maximum of five issue assignments at any given time. This does not include issues that have pull requests under review.
-3. All contributions (i.e., pull requests) must be submitted and reviewed by a human (see below for our detailed AI policy). This ensures that our codebase, which is used in production across the US, remains functional, secure, and maintainable. Further, this helps to promote a friendly environment for new contributors. All reviews require at least one review by a human, who may be assisted by AI tools. AI tools may be used for the development of pull requests, but all code must be checked for accuracy and completeness by the human submitter before the pull request can be reviewed. All AI usage should be disclosed upon submitting a pull request.
+3. All contributions (i.e., pull requests) must be submitted and reviewed by a human (see below for our more detailed [AI policy](#AI-policy). This ensures that our codebase, which is used in production across the US, remains functional, secure, and maintainable. Further, this helps to promote a friendly environment for new contributors. All reviews require at least one review by a human, who may be assisted by AI tools. AI tools may be used for the development of pull requests, but all code must be checked for accuracy and completeness by the human submitter before the pull request can be reviewed. All AI usage should be disclosed upon submitting a pull request.
 4. We reserve the right to reject low quality pull request submissions. Repeated offences may result in a ban from this repository.
 5. Conversation on an issue should be limited to the scope of the issue. Please use the [discussion section](https://github.com/learning-unlimited/ESP-Website/discussions) for discussions unrelated to specific issues.
+
+
 
 ### AI Policy
 
