@@ -20,7 +20,7 @@ Great, thanks for your interest in contributing to our project! We are really pa
    - Unnecessary tagging of individuals (i.e., using @username) may be considered harassment and may result in a ban.
 2. Please request assignment to an issue before working on it. This helps ensure that multiple contributors aren't working on the same task, helps keep track of responsibilities, and also allows the maintainers to provide feedback on suitability for new contributors.
    - New contributors are limited to a maximum of five issue assignments at any given time. This does not include issues that have pull requests under review.
-3. All contributions (i.e., pull requests) must be submitted and reviewed by a human (see below for our more detailed [AI policy](#AI-policy). This ensures that our codebase, which is used in production across the US, remains functional, secure, and maintainable. Further, this helps to promote a friendly environment for new contributors. All reviews require at least one review by a human, who may be assisted by AI tools. AI tools may be used for the development of pull requests, but all code must be checked for accuracy and completeness by the human submitter before the pull request can be reviewed. All AI usage should be disclosed upon submitting a pull request.
+3. All contributions (i.e., pull requests) must be submitted and reviewed by a human (see below for our more detailed [AI policy](#AI-policy)). This ensures that our codebase, which is used in production across the US, remains functional, secure, and maintainable. Further, this helps to promote a friendly environment for new contributors. All reviews require at least one review by a human, who may be assisted by AI tools. AI tools may be used for the development of pull requests, but all code must be checked for accuracy and completeness by the human submitter before the pull request can be reviewed. All AI usage should be disclosed upon submitting a pull request.
 4. We reserve the right to reject low quality pull request submissions. Repeated offences may result in a ban from this repository.
 5. Conversation on an issue should be limited to the scope of the issue. Please use the [discussion section](https://github.com/learning-unlimited/ESP-Website/discussions) for discussions unrelated to specific issues.
 
@@ -39,6 +39,13 @@ Once you have a development server installed on your machine, you can then contr
 7. Respond to the pull request review and address any requested changes.
 8. Possibly repeat \#6 and \#7 several times.
 9. Once the reviewer is satisfied with your changes, they will merge your pull request. Celebrate! 🎉
+
+Some resources that may be useful:
+
+* Django documentation (note that we are on an old version): https://docs.djangoproject.com
+* a summary, with some comments, of the structure of the repository: https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/directory_structure.rst
+* a description of how program modules work: https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/program_modules.rst
+* other utilities that we use: https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/utils.rst
 
 ### AI Policy
 
