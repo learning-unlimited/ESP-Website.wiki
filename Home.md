@@ -45,6 +45,7 @@ Some resources that may be useful:
 * [Django documentation (note that we are on an old version)](https://docs.djangoproject.com)
 * [a summary, with some comments, of the structure of the repository](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/directory_structure.rst)
 * [a description of how program modules work](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/program_modules.rst)
+* [details about our caching framework](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/cache.rst)
 * [other utilities that we use](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/utils.rst)
 
 ### AI Policy
