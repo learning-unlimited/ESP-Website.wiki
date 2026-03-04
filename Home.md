@@ -17,7 +17,7 @@ Great, thanks for your interest in contributing to our project! We are really pa
 ### Rules
 
 1. __Respect all contributors of the project__. Specifically, please make sure to follow our [Code of Conduct](https://github.com/learning-unlimited/ESP-Website?tab=coc-ov-file#readme). Remember, contributors include anyone who interacts with this repository, such as issue writers, commenters, committers, reviewers, and maintainers.
-   - Unnecessary tagging of individuals (i.e., using @username) may be considered harassment and may result in a ban.
+   - Please do NOT direct message or email the developers, or comment unnecessarily on issues or PRs, unless you have a concrete question. Letting us know that you have submitted a PR, or that the tests are passing, is unnecessary and bogs us down, slowing down our ability to review PRs. Unnecessary tagging of individuals (i.e., using @username) or messages may be considered harassment and may result in a ban.
 2. Please request assignment to an issue before working on it. This helps ensure that multiple contributors aren't working on the same task, helps keep track of responsibilities, and also allows the maintainers to provide feedback on suitability for new contributors.
    - New contributors are limited to a maximum of five issue assignments at any given time. This does not include issues that have pull requests under review.
    - New contributors are also limited to a maximum of five open pull requests at any given time. If you already have five pull requests open, the others will be ignored until you others have been merged or closed.
