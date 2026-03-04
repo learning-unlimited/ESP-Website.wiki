@@ -29,7 +29,7 @@ Great, thanks for your interest in contributing to our project! We are really pa
 
 ### Getting started
 
-Our codebase is based on [Django](http://djangoproject.com/), a library for the [Python](http://python.org/) language. In order to contribute to the project, you will most likely need to set up your own [local development environment](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/docker.rst). The procedure relies on Virtualbox, Vagrant and Fabric. Your working copy is on your computer, but it is shared with a virtual machine (VM) which actually renders the site.
+Our codebase is based on [Django](http://djangoproject.com/), a library for the [Python](http://python.org/) language. In order to contribute to the project, you will most likely need to set up your own [local development environment with Docker](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/docker.rst). Your working copy is on your computer, but it is shared with a virtual machine (VM) which actually renders the site.
 
 Once you have a development server installed on your machine, you can then contribute following [these instructions](https://github.com/learning-unlimited/ESP-Website/blob/main/docs/dev/contributing.rst) (and the above [rules](#rules). Roughly, the workflow is as follows:
 
