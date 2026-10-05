@@ -64,25 +64,37 @@ The use of generative AI is permitted for most aspects of a pull request submiss
 
 ## Who are you? (to be updated)
 
-We are all former student leaders, mostly at the MIT Educational Studies Program. Up until now all developers have been MIT students, but that is likely to change soon as we bring in more new developers. The list of people who have contributed include:
+The list of people who have contributed include:
 
+1. William Gearty*ᵐ (Yale '14, Stanford G)
+1. Katherine Brumberg*ᵐ (Yale '19)
+1. Ted Hwa*ᵐ (Stanford '98, G)
+1. Miles Calabresi*ᵐ (Yale '15)
 1. Jason Alonso ([MIT](http://web.mit.edu/) '04, G)
-2. Andrew Geng* ([MIT](http://web.mit.edu/) '11)
-3. Mike Axiak* ([MIT](http://web.mit.edu/) '09)
+2. Andrew Geng ([MIT](http://web.mit.edu/) '11)
+3. Mike Axiak ([MIT](http://web.mit.edu/) '09)
 4. Catharine Havasi ([MIT](http://web.mit.edu/) '03, [Brandeis](http://www.brandeis.edu/) G)
-5. Mike Price* ([MIT](http://web.mit.edu/) '08)
-6. Adam Seering* ([MIT](http://web.mit.edu/) '09)
+5. Mike Price ([MIT](http://web.mit.edu/) '08)
+6. Adam Seering ([MIT](http://web.mit.edu/) '09)
 7. Nelson Elhage ([MIT](http://web.mit.edu/) '09)
 8. Yuri Lin ([MIT](http://web.mit.edu/) '11)
 9. David Benjamin ([MIT](http://web.mit.edu/) '12)
 10. Reuben Aronson ([MIT](http://web.mit.edu/) '12)
-11. Alex Dehnert* ([MIT](http://web.mit.edu/) '12)
+11. Alex Dehnert ([MIT](http://web.mit.edu/) '12)
 12. Tony Valderrama ([MIT](http://web.mit.edu/) '11)
-13. Jordan Moldow* ([MIT](http://web.mit.edu/) '14)
-14. Ruth Byers* ([MIT](http://web.mit.edu/) '13)
-15. Vishal Dugar* ([BITS Pilani](http://www.bits-pilani.ac.in/) '12)
+14. Ruth Byers ([MIT](http://web.mit.edu/) '13)
+13. Jordan Moldow ([MIT](http://web.mit.edu/) '14)
+1. Miriam Gersh (MIT '14)
+1. Ben Kraft (MIT '15)
+1. Gurtej Kanwar (MIT '15, G)
+1. Benjamin Tidor (MIT '16)
+1. Favyen Bastani (MIT '16, G)
+1. Brian Chen (MIT '19)
+15. Vishal Dugar ([BITS Pilani](http://www.bits-pilani.ac.in/) '12)
 
-  * - They are still contributing
+ᵐ - Maintainers
+
+\* - Still contributing
 
 ## Why are you (over)doing this site?
 
