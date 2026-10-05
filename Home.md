@@ -2,10 +2,6 @@
 
 This site is used to track the code of an open-source web platform used by university students to run educational programs for middle and high school students. The code was originally used just at [http://esp.mit.edu](http://esp.mit.edu/), but it has since spread to run many other sites including [http://splashchicago.learningu.org](http://splashchicago.learningu.org) and [http://www.stanfordesp.org](http://www.stanfordesp.org). The source code is licensed under the [MIT License](https://opensource.org/license/mit).
 
-## News
-
-We've been selected for Google Summer of Code 2026! Feel free to take a look at our [GSoC Ideas page](https://docs.google.com/document/d/e/2PACX-1vQHE4OyXDdhDPkP2X7OWdSjauW_rQi1Fhr3RwEgTrSjDbrHO3nePDCdJkCheeocMrRTdqbHqnmb9WcG/pub).
-
 ## What?? I have a problem and I just need help!
 
 If you are having an issue __using__ the web site (i.e. you need help from us), please feel free to email us at **websupport** at **learningu.org**.
