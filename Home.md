@@ -1,3 +1,5 @@
+# WE WILL NOT BE PARTICIPATING IN GOOGLE SUMMER OF CODE 2027
+
 # Welcome to Learning Unlimited's ESP Website Source Code Repository
 
 This site is used to track the code of an open-source web platform used by university students to run educational programs for middle and high school students. The code was originally used just at [http://esp.mit.edu](http://esp.mit.edu/), but it has since spread to run many other sites including [http://splashchicago.learningu.org](http://splashchicago.learningu.org) and [http://www.stanfordesp.org](http://www.stanfordesp.org). The source code is licensed under the [MIT License](https://opensource.org/license/mit).
