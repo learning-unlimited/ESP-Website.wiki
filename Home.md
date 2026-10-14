@@ -1,6 +1,6 @@
 # WE WILL NOT BE PARTICIPATING IN GOOGLE SUMMER OF CODE 2027
 
-We have made the decision to not be involved with Google Summer of Code for the 2027 session. If anything changes, we will announce it here
+We have made the decision to not be involved with Google Summer of Code for the 2027 session. If anything changes, we will announce it here.
 
 # Welcome to Learning Unlimited's ESP Website Source Code Repository
 
